@@ -1,0 +1,201 @@
+#home {
+  width: 100%;
+  background-color: #000000;
+  height: auto; /**/
+  margin-top: 115px;
+}
+
+#home .landing-page {
+  width: 100%;
+  display: grid;
+  display: grid;
+  grid-template-columns: 1.5fr 0.9fr;
+  grid-template-rows: 2fr 1fr;
+  grid-column-gap: 30px;
+  grid-row-gap: 30px;
+  height: auto;
+}
+#home .landing-page .about-me__section {
+  background: #121214;
+  border-radius: 20px;
+  padding-bottom: 100px;
+}
+#home .landing-page .companys {
+  background: #121214;
+  direction: rtl;
+  padding: 10px 20px;
+  overflow: hidden;
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+  position: relative;
+}
+#home .landing-page .companys h1 {
+  word-spacing: -3px;
+  margin-top: 10px;
+  font-size: 25px;
+  color: hsl(0, 0%, 81%);
+}
+
+#home .landing-page .companys .brand-container {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100px;
+  display: flex;
+  width: 730px;
+  position: absolute !important;
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+  margin-top: 30px;
+}
+#home .landing-page .companys .brand-container img {
+  width: 150px;
+  position: absolute;
+  height: auto;
+  left: 100%;
+  filter: contrast(0);
+  animation: anime 10s linear infinite;
+}
+#home .landing-page .companys .brand-container::after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, #121214, transparent, #121214);
+  left: 0;
+  top: 0;
+  position: absolute;
+}
+@keyframes anime {
+  0% {
+    left: 100%;
+  }
+  100% {
+    left: -150px;
+  }
+}
+#home #profile {
+  border-radius: 20px;
+  grid-area: 1 / 2 / 3 / 3;
+}
+#home .about-me__section {
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+
+  border-radius: 20px;
+  color: rgb(216, 216, 216);
+  padding: 20px;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+
+  direction: rtl;
+  grid-area: 1 / 1 / 2 / 2;
+}
+#home .about-me__section p {
+  margin-top: 10px;
+  color: rgba(240, 248, 255, 0.356);
+}
+#home .about-me__section h2 {
+  font-size: 45px;
+  margin-top: 10px;
+  word-spacing: -5px;
+
+  background: linear-gradient(
+    to right,
+    #d3d3d3,
+    #d3d3d3,
+    #d3d3d3,
+    var(--primary-color)
+  );
+
+  -webkit-background-clip: text;
+  color: transparent;
+  line-height: 60px;
+  font-weight: 500;
+}
+#home .about-me__section h4 {
+  font-size: 18px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+  color: rgba(240, 248, 255, 0.349);
+
+  gap: 7px;
+}
+#home .about-me__section .cv-button {
+  position: absolute;
+  bottom: 40px;
+  right: 20px;
+}
+#home .about-me__section .cv-button button {
+  border: none;
+  background-color: var(--primary-color);
+  cursor: pointer;
+  padding: 5px 15px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 15px;
+  font-size: 18px;
+  color: aliceblue;
+  border: 1px solid rgba(240, 248, 255, 0.089);
+}
+#home .about-me__section .cv-button button:hover {
+  background-color: transparent;
+}
+#home .about-me__section h4 .circus {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: greenyellow;
+}
+#home .companys {
+  border-radius: 20px;
+
+  grid-area: 2 / 1 / 3 / 2;
+}
+#home .about-content__part {
+  width: 100%;
+  height: 360px;
+  margin-top: 30px;
+  background: #121214;
+  border-radius: 20px;
+}
+#home #projects {
+  margin-top: 30px;
+}
+@media only screen and (max-width: 918px) {
+  #home .landing-page {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3fr 2.2fr 1fr;
+    height: auto;
+    grid-row-gap: 25px;
+  }
+  #home #profile {
+    border-radius: 20px;
+    grid-area: 1 / 1 / 2 / 2;
+  }
+  #home .about-me__section {
+    border-radius: 20px;
+
+    grid-area: 2 / 1 / 3 / 2;
+  }
+  #home .companys {
+    border-radius: 20px;
+
+    grid-area: 3 / 1 / 4 / 2;
+  }
+}
+@media only screen and (max-width: 768px) {
+  #home .about-me__section h2 {
+    font-size: 35px;
+  }
+}
+@media only screen and (max-width: 543px) {
+  #home .about-me__section h2 {
+    font-size: 25px;
+  }
+}

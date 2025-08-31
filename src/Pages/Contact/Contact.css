@@ -1,0 +1,179 @@
+#contact {
+  width: 100%;
+  background-color: #000000;
+  margin-top: 115px;
+}
+#contact .contact-area {
+  background: #121214;
+  width: 100%;
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+  height: 700px;
+  border-radius: 20px;
+}
+#contact .title {
+  width: 100%;
+  color: aliceblue;
+
+  padding-top: 20px;
+  text-align: center;
+}
+#contact .title h1 {
+  font-size: 35px;
+  word-spacing: -5px;
+}
+#contact .title p {
+  color: #919191;
+}
+#contact .contact-container {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  grid-template-rows: 1fr;
+  grid-column-gap: 20px;
+
+  height: 470px;
+  margin-top: 30px;
+  padding: 0 30px;
+  grid-row-gap: 0px;
+}
+#contact .contact-container .info-box {
+  padding: 50px 40px;
+  border: 1px solid hwb(240 46.7% 51% / 0.2);
+  border-radius: 20px;
+  position: relative;
+  color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  direction: rtl;
+  justify-content: space-around;
+  list-style: none;
+}
+#contact .contact-container .info-box .info-item svg {
+  color: var(--primary-color);
+  font-size: 22px;
+}
+#contact .contact-container .info-box .info-item .item-title {
+  font-size: 18px;
+  color: hsl(0, 0%, 80%);
+}
+#contact .contact-container .info-box .info-item .item-title::after {
+  content: " :";
+}
+#contact .contact-container .info-box .info-item .item-desc {
+  color: hsl(0, 0%, 62.4%);
+  font-style: 17px;
+}
+#contact .contact-container .input-box {
+  border: 1px solid hwb(240 46.7% 51% / 0.2);
+  border-radius: 20px;
+  position: relative;
+}
+#contact .contact-container .input-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 0.5fr 1fr;
+
+  grid-column-gap: 30px;
+
+  padding: 0 30px;
+  height: 80%;
+  grid-row-gap: 0px;
+}
+.full-name {
+  grid-area: 1 / 1 / 2 / 2;
+}
+.gmail {
+  grid-area: 1 / 2 / 2 / 3;
+}
+.massage {
+  grid-area: 2 / 1 / 3 / 3;
+}
+
+#contact .contact-container .input-container p {
+  text-align: right;
+  color: hsl(0, 0%, 62.4%);
+}
+#contact .contact-container .input-container input {
+  width: 100%;
+
+  margin-top: 7px;
+  border-radius: 10px;
+  border: 1px solid hwb(240 47% 51% / 0.459);
+  background: transparent;
+  outline: none;
+  padding: 0 15px;
+  transition: 0.2s;
+  color: aliceblue;
+
+  direction: rtl;
+  height: 60px;
+}
+#contact .contact-container .input-container textarea {
+  width: 100%;
+  outline: none;
+  color: aliceblue;
+
+  margin-top: 7px;
+  border: 1px solid hwb(240 47% 51% / 0.459);
+  background: transparent;
+  padding: 10px 15px;
+  direction: rtl;
+  font-size: 17px;
+
+  resize: none;
+  border-radius: 10px;
+  height: 70%;
+  transition: 0.2s;
+}
+#contact .contact-container .input-container input:focus,
+#contact .contact-container .input-container textarea:focus {
+  border: 1px solid var(--primary-color);
+}
+#contact .input-box .send-massage__btn {
+  width: 140px;
+  height: 45px;
+  background: var(--primary-color);
+  border: 1px solid hwb(240 47% 51% / 0.459);
+  border-radius: 20px;
+  color: aliceblue;
+  position: absolute;
+  right: 30px;
+  cursor: pointer;
+  bottom: 30px;
+  transition: 0.3s ease-in-out;
+  font-size: 16px;
+}
+#contact .input-box .send-massage__btn:hover {
+  background: transparent;
+}
+@media only screen and (max-width: 768px) {
+  #contact .contact-area {
+    height: auto;
+    padding-bottom: 20px;
+  }
+  #contact .contact-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: 2fr 1.2fr;
+
+    height: auto;
+    grid-row-gap: 20px;
+  }
+  #contact .contact-container .info-box {
+    padding: 20px 20px;
+  }
+  #contact .contact-container .input-container {
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, 1fr) 3.5fr;
+  }
+  .full-name {
+    grid-area: 1 / 1 / 2 / 2;
+  }
+  .gmail {
+    grid-area: 2 / 1 / 3 / 2;
+  }
+  .massage {
+    grid-area: 3 / 1 / 4 / 2;
+  }
+}

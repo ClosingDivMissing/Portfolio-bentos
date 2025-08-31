@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  padding: 0;
+  font-family: "kalameh";
+  text-decoration: none;
+}
+html {
+  background-color: #000000;
+}
+
+.container {
+  max-width: 1270px;
+  margin: auto;
+  min-width: 918px;
+
+  height: 100%;
+}
+@media only screen and (max-width: 918px) {
+  .container {
+    width: 90%;
+    min-width: auto;
+  }
+}

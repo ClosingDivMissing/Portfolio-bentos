@@ -1,0 +1,210 @@
+#service {
+  width: 100%;
+  background-color: #000000;
+  margin-top: 115px;
+}
+
+#service .services {
+  background: #121214;
+  width: 100%;
+  height: 550px;
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+  border-radius: 20px;
+}
+
+#service .pricing {
+  background: #121214;
+  width: 100%;
+  height: 800px;
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+  border-radius: 20px;
+  margin-top: 30px;
+}
+#service .title {
+  color: aliceblue;
+  text-align: center;
+  padding-top: 30px;
+}
+#service .title h5 {
+  font-size: 17px;
+  font-weight: 500;
+  color: hsl(0, 0%, 62.4%);
+}
+#service .title h1 {
+  font-size: 40px;
+  color: hsl(0, 0%, 81%);
+  word-spacing: -5px;
+  font-weight: 600;
+}
+.services .card-container {
+  display: grid;
+  padding: 0 40px;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 25px;
+  color: hsl(0, 0%, 80%);
+  height: 360px;
+
+  grid-row-gap: 25px;
+}
+.services .card-container .service-card {
+  border: 1px solid hwb(240 47% 51% / 0.253);
+  border-radius: 15px;
+  padding: 35px;
+  margin-top: 20px;
+  direction: rtl;
+  transition: 0.3s;
+}
+.services .card-container .service-card:hover {
+  border: 1px solid var(--primary-color);
+}
+.services .card-container .service-card svg {
+  font-size: 55px;
+  margin-top: 30px;
+
+  color: rgb(159, 159, 159);
+}
+.services .card-container .service-card h2 {
+  font-size: 23px;
+  font-weight: 600;
+  color: rgb(192, 192, 192);
+}
+
+.services .card-container .service-card p {
+  margin-top: 15px;
+  font-size: 17px;
+  color: #77777d;
+}
+.pricing .pricing-card__container {
+  width: 100%;
+  padding: 0 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 30px;
+  grid-row-gap: 0px;
+  height: 10px;
+  margin-top: 25px;
+}
+.pricing .pricing-card__container .pricing-card {
+  border-radius: 20px;
+  border: 1px solid rgba(119, 119, 125, 0.2);
+  padding: 10px;
+  height: 570px;
+}
+.pricing .pricing-card__container .pricing-card .upper-card {
+  color: #77777d;
+  height: 225px;
+  border-radius: 20px;
+  padding: 15px 25px;
+  direction: rtl;
+  border: 1px solid rgba(119, 119, 125, 0.2);
+}
+.pricing .pricing-card__container .pricing-card .upper-card h4 {
+  margin: 15px 0;
+  font-style: italic;
+  font-size: 26px;
+  color: #c0c0c0;
+}
+.pricing .pricing-card__container .pricing-card .upper-card p {
+  width: 100%;
+  font-size: 18px;
+  word-spacing: -3px;
+}
+.pricing .pricing-card__container .pricing-card .upper-card h2 {
+  color: var(--primary-color);
+  margin-top: 5px;
+  word-spacing: -2px;
+  font-weight: 600;
+  font-size: 30px;
+}
+.pricing .pricing-card__container .pricing-card .upper-card h2::before {
+  font-size: 18px;
+  font-weight: 600;
+  content: "تومان";
+}
+
+.pricing .pricing-card__container .pricing-card .upper-card h2::after {
+  content: "/ ساعت";
+  font-size: 20px;
+  color: hsl(0, 0%, 62.4%);
+}
+.pricing .pricing-card__container .pricing-card .lower-card {
+  padding: 0 30px;
+  color: #77777d;
+  direction: rtl;
+  list-style: none;
+
+  height: 55%;
+  font-size: 17px;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+}
+.pricing .pricing-card__container .pricing-card .lower-card:after {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  right: 0;
+  background: linear-gradient(to top, #121214, #12121470, transparent);
+}
+.pricing .pricing-card__container .pricing-card .lower-card li::before {
+  content: "←";
+  font-size: 14px;
+}
+.pricing .pricing-card__container .pricing-card .lower-card button {
+  position: absolute;
+  bottom: 20px;
+  z-index: 1;
+  width: 145px;
+  height: 45px;
+  color: white;
+  background: var(--primary-color);
+  cursor: pointer;
+  border-radius: 15px;
+  transition: 0.3s;
+  border: none;
+  right: 25px;
+  font-size: 18px;
+  border: 1px solid rgba(119, 119, 125, 0.2);
+}
+.pricing .pricing-card__container .pricing-card .lower-card button:hover {
+  background: transparent;
+}
+
+@media only screen and (max-width: 918px) {
+  .services .card-container {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    height: auto;
+  }
+  #service .services {
+    padding-bottom: 20px;
+    height: auto;
+  }
+  #service .pricing {
+    height: auto;
+    padding-bottom: 20px;
+  }
+  .pricing .pricing-card__container {
+    grid-template-columns: repeat(2, 1fr);
+    height: auto;
+    grid-row-gap: 20px;
+    grid-template-rows: repeat(2, 1fr);
+  }
+}
+@media only screen and (max-width: 678px) {
+  .services .card-container {
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+  .pricing .pricing-card__container {
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+}

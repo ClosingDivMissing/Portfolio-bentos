@@ -1,0 +1,102 @@
+#sidebar {
+  width: 300px;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 100;
+  background: #121214;
+  align-items: center;
+  justify-content: space-between;
+  display: flex;
+  position: fixed;
+  padding: 0 10px;
+  height: 100%;
+}
+.cover-page {
+  width: 100%;
+  z-index: 99;
+  height: 100%;
+  position: fixed !important;
+  backdrop-filter: blur(3px);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+#sidebar .nav-items {
+  color: rgb(214, 214, 214);
+  font-size: 17px;
+  flex-direction: column;
+
+  width: 100%;
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+#sidebar .nav-items .exit-btn {
+  position: absolute;
+  top: 30px;
+  cursor: pointer;
+  right: 30px;
+}
+#sidebar .nav-items li {
+  transition: 0.3s;
+  cursor: pointer;
+}
+#sidebar .nav-items .active-page {
+  color: var(--primary-color);
+}
+#navbar .nav-items li:hover {
+  color: var(--primary-color);
+}
+#navbar .hire-me__button button {
+  border: 1px solid rgba(212, 212, 212, 0.144);
+  background: transparent;
+  color: rgb(214, 214, 214);
+  padding: 7px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#navbar .hire-me__button button:hover {
+  background-color: var(--primary-color);
+}
+
+#navbar .hire-me__button button svg {
+  font-size: 15px;
+}
+#navbar .hamburger-menu {
+  display: none;
+  cursor: pointer;
+}
+#navbar .hamburger-menu svg {
+  color: white;
+  font-size: 35px;
+}
+@media only screen and (max-width: 918px) {
+  #navbar .hire-me__button {
+    display: none;
+  }
+  #navbar .nav-items {
+    width: 300px;
+    height: 100%;
+    flex-direction: column;
+    display: none;
+  }
+  #navbar .nav-items svg {
+    font-size: 30px;
+    position: absolute;
+    cursor: pointer;
+    top: 30px;
+    display: block;
+    right: 20px;
+  }
+  #navbar .hamburger-menu {
+    display: block;
+  }
+}

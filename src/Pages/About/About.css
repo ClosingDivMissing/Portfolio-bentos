@@ -1,0 +1,301 @@
+#about {
+  width: 100%;
+  margin-top: 115px;
+  background-color: #000000;
+}
+#about .hero-section {
+  height: 450px;
+  display: flex;
+  justify-content: space-between;
+}
+#about .hero-section .about-me__section {
+  width: 64%;
+  border-radius: 20px;
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+  color: aliceblue;
+  padding: 10px 30px;
+  position: relative;
+  direction: rtl;
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+  height: 100%;
+  background: #121214;
+}
+
+#about .hero-section .about-me__section h1 {
+  margin-top: 15px;
+  color: #cacaca;
+  font-size: 35px;
+  font-weight: 600;
+  word-spacing: -5px;
+}
+#about .hero-section .about-me__section p {
+  color: #919191;
+  font-size: 17px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  display: -webkit-box;
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 7;
+  text-align: justify;
+}
+#about .hero-section .about-me__section button {
+  font-size: 18px;
+  height: 40px;
+  border-radius: 15px;
+  margin-top: 20px;
+  bottom: 40px;
+  right: 30px;
+  position: absolute;
+  cursor: pointer;
+  width: 140px;
+  color: aliceblue;
+  border: 1px solid rgba(255, 255, 255, 0.137);
+
+  background: var(--primary-color);
+}
+#about .hero-section .profile {
+  width: 34%;
+  border-radius: 20px;
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #121214;
+}
+
+#about .resume-section {
+  width: 100%;
+
+  display: flex;
+  margin-top: 30px;
+  justify-content: space-between;
+  height: 600px;
+}
+#about .resume-section .education {
+  width: 49%;
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+  border-radius: 20px;
+  height: 100%;
+  background: #121214;
+}
+#about .resume-section .experience {
+  width: 49%;
+  height: 100%;
+  padding: 15px 30px;
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+  border-radius: 20px;
+  background: #121214;
+  direction: rtl;
+}
+#about .resume-section .education {
+  width: 49%;
+  height: 100%;
+  padding: 15px 30px;
+  border-radius: 20px;
+  background: #121214;
+  direction: rtl;
+}
+#about .resume-section .title {
+  font-size: 25px;
+  margin-top: 15px;
+  font-style: italic;
+  color: aliceblue;
+  margin-bottom: 20px;
+}
+
+#about .resume-section .card-container {
+  color: aliceblue;
+  display: flex;
+
+  flex-direction: column;
+}
+#about .resume-section .card-container .experience-card {
+  display: flex;
+
+  height: 150px;
+  gap: 20px;
+  width: 100%;
+  border-bottom: 1px solid rgba(240, 248, 255, 0.089);
+}
+#about .resume-section .card-container .education-card {
+  display: flex;
+
+  height: 150px;
+  gap: 20px;
+  width: 100%;
+  border-bottom: 1px solid rgba(240, 248, 255, 0.089);
+}
+#about .resume-section .card-container .icon {
+  width: 10%;
+
+  width: 50px;
+  height: 50px;
+  border: 1px solid var(--primary-color);
+  display: flex;
+  margin-top: 22px;
+  border-radius: 15px;
+  opacity: 0.7;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+}
+#about .resume-section .card-container .icon svg {
+  font-size: 30px;
+}
+
+#about .resume-section .card-container .card-text {
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#about .resume-section .card-container .card-text .card-date {
+  border: 1px solid rgba(240, 248, 255, 0.24);
+  color: rgba(240, 248, 255, 0.24);
+  width: 100px;
+  text-align: center;
+  border-radius: 4px;
+}
+#about .resume-section .card-container .card-text .card-title {
+  font-size: 20px;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+#about .resume-section .card-container .card-text .card-company {
+  color: #a8a8a8;
+}
+#about .testinomials {
+  width: 100%;
+  height: 500px;
+  box-shadow: #ffffff06 0 0.362176px 0.651917px -1px inset,
+    #ffffff09 0 3px 5.4px -2px inset;
+  background-color: #121214;
+  border-radius: 20px;
+  margin-top: 30px;
+}
+#about .testinomials .title {
+  width: 100%;
+  color: aliceblue;
+
+  padding-top: 20px;
+  text-align: center;
+}
+#about .testinomials .title h1 {
+  font-size: 35px;
+  word-spacing: -5px;
+}
+#about .testinomials .title h4 {
+  color: #919191;
+}
+#about .testinomials .testinomials-card__container {
+  width: 100%;
+  padding: 0 30px;
+  margin-top: 30px;
+}
+#about .testinomials .client-card {
+  width: 100%;
+  padding: 25px 20px;
+  color: aliceblue;
+  height: 305px;
+  direction: rtl;
+  border: 1px solid #a8a8a846;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+#about .testinomials .client-card:hover {
+  border: 1px solid var(--primary-color);
+}
+#about .testinomials .client-card img {
+  border-radius: 50%;
+  width: 60px;
+  padding: 10px 0;
+}
+#about .testinomials .client-card .content {
+  color: #919191;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  display: -webkit-box;
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  font-size: 16px;
+  text-align: justify;
+}
+#about .testinomials .client-card .author p:first-child {
+  font-size: 20px;
+}
+#about .testinomials .client-card .author p:last-child {
+  color: #919191;
+  font-size: 14px;
+}
+@media only screen and (max-width: 918px) {
+  #about .hero-section {
+    flex-direction: column;
+    gap: 15px;
+    height: 800px;
+    flex-direction: column-reverse;
+  }
+  #about .hero-section .about-me__section {
+    width: 100%;
+  }
+  #about .hero-section .profile {
+    width: 100%;
+
+    margin: auto;
+  }
+  #about .hero-section .profile #profile-picture .bg-image {
+    width: 240px;
+  }
+  #about .hero-section .profile #profile-picture .avatar-img {
+    width: 150px;
+  }
+  #about .testinomials .client-card {
+    width: 95%;
+    margin: auto;
+  }
+}
+@media only screen and (max-width: 768px) {
+  #about .resume-section {
+    flex-direction: column;
+    height: auto;
+    gap: 15px;
+  }
+
+  #about .resume-section .experience {
+    width: 100%;
+  }
+  #about .resume-section .education {
+    width: 100%;
+  }
+  #about .hero-section .about-me__section {
+    padding-bottom: 100px;
+    height: 80%;
+  }
+
+  #about .hero-section .about-me__section h1 {
+    font-size: 30px;
+    text-align: center;
+  }
+  #about .testinomials .testinomials-card__container {
+    padding: 0 10px;
+  }
+}
+@media only screen and (max-width: 420px) {
+  #about .hero-section .about-me__section h1 {
+    font-size: 22px;
+  }
+}
