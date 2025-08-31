@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/Portfolio-bentos/static/css/main.af224a31.css",
+    "main.js": "/Portfolio-bentos/static/js/main.4d8c7ac3.js",
+    "static/media/man.png": "/Portfolio-bentos/static/media/man.a5aa87d1666b1fee61ca.png",
+    "static/media/item2.jpg": "/Portfolio-bentos/static/media/item2.7fcf89d14e25ebbbf25d.jpg",
+    "static/media/profile.png": "/Portfolio-bentos/static/media/profile.4f12912559d6168ef94d.png",
+    "static/media/item1.jpg": "/Portfolio-bentos/static/media/item1.444744d35f7dec13e84a.jpg",
+    "static/media/item3.jpg": "/Portfolio-bentos/static/media/item3.a024fe2f2762dffcdc90.jpg",
+    "static/media/item4.jpg": "/Portfolio-bentos/static/media/item4.1387c64abe5248388770.jpg",
+    "static/media/circus.png": "/Portfolio-bentos/static/media/circus.2e70a30996d64eef0849.png",
+    "static/media/slick.svg": "/Portfolio-bentos/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/Portfolio-bentos/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/Portfolio-bentos/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/Portfolio-bentos/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/Portfolio-bentos/index.html",
+    "main.af224a31.css.map": "/Portfolio-bentos/static/css/main.af224a31.css.map",
+    "main.4d8c7ac3.js.map": "/Portfolio-bentos/static/js/main.4d8c7ac3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.af224a31.css",
+    "static/js/main.4d8c7ac3.js"
+  ]
+}
